@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Intro Screen -->
+    <div id="intro-screen" class="screen active">
+        <button id="intro-btn" class="glow-btn">Click to Open</button>
+    </div>
+
+    <!-- Volume Warning Overlay -->
+    <div id="volume-warning" class="overlay">
+        <div class="message-box">
+            <p><span style="font-size: 3rem; display: block; margin-bottom: 20px;">🔊</span>Make sure to increase volume
+                for the best experience!</p>
+        </div>
+    </div>
+
+    <!-- Happy Valentine's Day Overlay -->
+    <div id="happy-vday" class="overlay">
+        <h1 class="big-title">HAPPY VALENTINE'S DAY! ❤️</h1>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="screen">
+        <div class="heart-container" id="heart-container"></div>
+
+        <h1 class="main-title">I LOVE YOU WURA!</h1>
+
+        <!-- Section 1 -->
+        <section id="section1" class="content-section" data-color="#4a148c">
+            <div class="text-content">
+                <h2>My Special Love</h2>
+                <p>I Love you Wura and I'm so happy God placed you in my life, there's no other woman out there I've met
+                    that is like you. You're my one and only special love and i can never get enough of you.</p>
+            </div>
+            <div class="image-content">
+                <img src="Img/1.jpeg" alt="Us 1" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Section 2 -->
+        <section id="section2" class="content-section" data-color="#880e4f">
+            <div class="text-content">
+                <h2>Priceless</h2>
+                <p>I get lost in your eyes everytime i look into them. You are so beautiful that my words can't fully
+                    express your glamour. Your skin radiates everytime the Sun is out and shines on you, you're like,
+                    expensive in some hands, but PRICELESS in mine. I value you so much and I want continue to make you
+                    happy.</p>
+            </div>
+            <div class="image-content">
+                <img src="Img/2.jpeg" alt="Us 2" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Section 3 -->
+        <section id="section3" class="content-section" data-color="#311b92">
+            <div class="text-content">
+                <h2>A Smile for You</h2>
+                <p>I want you to have a wonderful wonderful day. It may be or may have been stressful, but I pray this
+                    puts a smile on your lovely face.</p>
+            </div>
+            <div class="image-content">
+                <img src="Img/3.jpeg" alt="Us 3" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section id="section4" class="content-section" data-color="#006064">
+            <div class="text-content">
+                <h2>Always & Forever</h2>
+                <p>I can't express how much i love you, yet. You make me smile everytime I'm with you, evertime I'm
+                    down, you cheer me up, you never cease to suprise and amaze me, and I want to continue to love you
+                    and cheerish you the way you love me and more. I will love you the way God has called me to, for
+                    husbands to love their wives like Christ loves the church.</p>
+            </div>
+            <div class="image-content">
+                <img src="Img/4.jpeg" alt="Us 4" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Section 5 -->
+        <section id="section5" class="content-section" data-color="#b71c1c" style="flex-direction: column;">
+            <div class="text-content" style="text-align: center; max-width: 800px;">
+                <h2>My Everything</h2>
+                <p>I love you so much baby. Have a wonderful wonderful day my beautiful, cute, amazing, lovely, and
+                    radiant Wura. MWUAHHHH</p>
+            </div>
+            <div class="gallery-grid">
+                <!-- Requested Images -->
+                <div class="gallery-item"><img src="Img/WhatsApp Image 2026-02-14 at 10.00.23 (1).jpeg" alt="Memory"
+                        loading="lazy"></div>
+                <div class="gallery-item"><img src="Img/WhatsApp Image 2026-02-14 at 10.00.23.jpeg" alt="Memory"
+                        loading="lazy"></div>
+                <div class="gallery-item"><img src="Img/WhatsApp Image 2026-02-14 at 10.00.24.jpeg" alt="Memory"
+                        loading="lazy"></div>
+                <div class="gallery-item"><img src="Img/WhatsApp Image 2026-02-14 at 10.03.37.jpeg" alt="Memory"
+                        loading="lazy"></div>
+
+                <!-- Videos as GIFs -->
+                <div class="gallery-item">
+                    <video autoplay loop muted playsinline loading="lazy"
+                        style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
+                        <source src="Vids/WhatsApp Video 2026-02-14 at 10.00.17.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="gallery-item">
+                    <video autoplay loop muted playsinline loading="lazy"
+                        style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
+                        <source src="Vids/WhatsApp Video 2026-02-14 at 10.00.18.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Made with all my heart ❤️</p>
+        </footer>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="Music/bg-music.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
